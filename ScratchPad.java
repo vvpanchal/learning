@@ -32,7 +32,7 @@ public class ScratchPad {
 //		loop1();
 //		loop2();
 		
-		String myName = "shailpanchals";
+		String myName = "areallylongnamewithrepeatingletters";
 		char [] charMap = myName.toCharArray();
 		int [] charFreq = new int [26];
 		
@@ -44,7 +44,6 @@ public class ScratchPad {
 		for (int i : charFreq) System.out.println (i);
 		
 //		A myStudent = new A();
-//		myStudent.aadhar = "283746578695";
 //		myStudent.id = 1;
 //		myStudent.name = "Shail";
 //		
@@ -57,7 +56,6 @@ public class ScratchPad {
 //		java.util.Arrays.copyOf(arr, 0);
 //		
 //		A newSt = new A();
-//		newSt.aadhar = "123456789098";
 //		newSt.id = 2;
 //		newSt.name = "Avi";
 //		
